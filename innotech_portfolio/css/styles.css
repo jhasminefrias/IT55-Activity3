@@ -1,0 +1,187 @@
+/* Google Fonts Import: Techy Mono/Sans */
+@import url('https://fonts.google.com/share?selection.family=Amarante|Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900|Sansation:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700');
+
+/* Root Variables for Tech Theme Colors */
+:root {
+  --color-bg: #161b22;
+  --color-primary: #2188ff;
+  --color-accent: #18f6ff;
+  --color-highlight: #33ffa8;
+  --color-card-bg: #232a34;
+  --color-text: #e6edf3;
+  --color-muted: #8b949e;
+}
+
+/* General Body and Font Setup */
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: 'Roboto Mono', 'Roboto', monospace, sans-serif;
+  font-size: 1.1rem;
+  letter-spacing: 0.02em;
+}
+
+/* Navbar Customization */
+.navbar, .navbar-brand {
+  background: linear-gradient(90deg, var(--color-primary), var(--color-accent) 80%);
+  font-family: 'Roboto Mono', monospace;
+  box-shadow: 0 2px 8px 0 rgba(24, 246, 255, 0.08);
+}
+
+.nav-link {
+  color: var(--color-text) !important;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+.nav-link.active,
+.nav-link:hover {
+  color: var(--color-accent) !important;
+}
+
+/* Hero Section */
+.bg-light {
+  background: radial-gradient(circle, #232a34 70%, #161b22 100%);
+  color: var(--color-accent);
+  padding: 5rem 1rem 4rem 1rem;
+}
+
+.display-4 {
+  font-size: 2.8rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--color-highlight);
+}
+
+.lead {
+  color: var(--color-muted);
+}
+
+.btn-primary {
+  background: linear-gradient(90deg, var(--color-primary), var(--color-accent));
+  color: #fff;
+  font-weight: 600;
+  border: none;
+  border-radius: 2rem;
+  transition: background 0.3s, box-shadow 0.3s;
+  box-shadow: 0 6px 18px 0 rgba(24, 246, 255, 0.12);
+}
+
+.btn-primary:hover {
+  background: var(--color-accent);
+  color: var(--color-bg);
+  box-shadow: 0 8px 24px 0 rgba(51, 255, 168, 0.18);
+}
+
+/* Section Titles */
+h2 {
+  color: var(--color-highlight);
+  font-family: 'Roboto Mono', 'Roboto', monospace;
+  font-size: 2rem;
+  margin-bottom: 2rem;
+}
+
+/* Cards: Services, Portfolio */
+.card {
+  background-color: var(--color-card-bg);
+  border: 1px solid var(--color-primary);
+  border-radius: 1.1rem;
+  box-shadow: 0 2px 12px 0 rgba(33, 136, 255, 0.07);
+  transition: transform 0.2s, border-color 0.2s;
+}
+.card:hover {
+  transform: translateY(-4px) scale(1.03);
+  border-color: var(--color-highlight);
+  box-shadow: 0 4px 20px rgba(51,255,168,0.09);
+}
+
+.card-title, .card-text {
+  color: var(--color-text);
+  font-family: 'Roboto', sans-serif;
+}
+.card-title {
+  color: var(--color-accent);
+  font-size: 1.3rem;
+  margin-bottom: 0.7rem;
+}
+
+/* Portfolio Images */
+.card-img-top {
+  width: 100%;
+  aspect-ratio: 16 / 9; /* or 4 / 3, etc. */
+  object-fit: cover;
+  border-top-left-radius: 1.1rem;
+  border-top-right-radius: 1.1rem;
+  transition: filter 0.25s;
+  filter: grayscale(20%);
+}
+
+.card:hover .card-img-top {
+  filter: grayscale(0%) drop-shadow(0 0 10px var(--color-accent));
+}
+
+/* Contact Form Section */
+form label {
+  color: var(--color-accent);
+  font-family: 'Roboto Mono', monospace;
+}
+.form-control {
+  background: #21262d;
+  border: 1px solid var(--color-muted);
+  color: var(--color-text);
+  border-radius: 0.7rem;
+  transition: border-color 0.2s;
+}
+.form-control:focus {
+  border-color: var(--color-accent);
+  box-shadow: 0 0 0 0.15rem var(--color-accent);
+  outline: none;
+}
+
+/* Footer */
+footer {
+  background: var(--color-primary);
+  color: var(--color-bg);
+  font-family: 'Roboto Mono', monospace;
+  font-size: 1rem;
+  letter-spacing: 0.03em;
+  box-shadow: 0 -2px 10px 0 rgba(33,136,255,0.04);
+}
+footer a {
+  color: var(--color-bg) !important;
+  opacity: 0.7;
+  transition: opacity 0.16s;
+}
+footer a:hover {
+  opacity: 1;
+  color: var(--color-accent) !important;
+}
+
+/* Modal Customization */
+.modal-content {
+  background: var(--color-card-bg);
+  color: var(--color-accent);
+  border: 2px solid var(--color-accent);
+  border-radius: 1.2rem;
+}
+.modal-header {
+  border-bottom: 1px solid var(--color-primary);
+}
+
+/* Responsive tweaks for mobile */
+@media (max-width: 575.98px) {
+  .display-4 {
+    font-size: 1.75rem;
+  }
+  h2 {
+    font-size: 1.3rem;
+  }
+  section.bg-light {
+    padding: 2.5rem 1rem 2rem 1rem;
+  }
+}
+
+/* Subtle Glow on Focus */
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 1.5px;
+}
